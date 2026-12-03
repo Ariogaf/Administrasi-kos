@@ -1,0 +1,2 @@
+L1-K02|Amany|K|0|1|2|100|3|1750000.00|AKTIF|Tepat Waktu
+L3-K01|Ario|V|2|0|2|100|3|3650000.00|AKTIF|Tepat Waktu
